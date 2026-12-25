@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORMs</title>
+</head>
+<body dir="rtl">
+    
+<fieldset>
+    <legend>فرم ثبت نام</legend>
+    <form action="">
+
+        <table width="450" border="0" align="center">
+            <tr>
+                <td width="200" align="left">
+                    <label>نام :</label>
+                </td>
+                <td>
+                    <input type="text" maxlength="15" size="28" placeholder="نام خود را وارد کنید">
+                </td>
+            </tr>
+
+            <tr>
+                <td width="200" align="left">
+                    <label>ایمیل :</label>
+                </td>
+                <td>
+                    <input type="email" size="28" placeholder="ایمیل خود را وارد کنید">
+                </td>
+            </tr>
+
+            <tr>
+                <td width="200" align="left">
+                    <label>رمز عبور :</label>
+                </td>
+                <td>
+                    <input type="password" size="28" placeholder="رمز عبور خود را وارد کنید">
+                </td>
+            </tr>
+
+            <tr>
+                <td width="200" valign="top" align="left">
+                    <label>آدرس :</label>
+                </td>
+                <td>
+                    <textarea cols="28" rows="7"></textarea>
+                </td>
+            </tr>
+
+            <tr>
+                <td align="left">
+                    <label>جنسیت :</label>
+                </td>
+                <td>
+                    <input type="radio" name="parham">مرد
+                    <input type="radio" name="parham">زن
+                </td>
+            </tr>
+
+            <tr>
+                <td align="left">
+                    <label>استان :</label>
+                </td>
+                <td>
+                    <select>
+                        <option selected>همدان</option>
+                        <option>اصفهان</option>
+                        <option>کرمانشاه</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td align="left">
+                    <label>شهر :</label>
+                </td>
+                <td>
+                    <select>
+                        <optgroup label="همدان">
+                            <option>اسدآباد</option>
+                            <option selected>بهار</option>
+                            <option>ملایر</option>
+                        </optgroup>
+                        <optgroup label="اصفهان">
+                            <option>کاشان</option>
+                            <option>اردستان</option>
+                            <option>نجف‌آباد</option>
+                        </optgroup>
+                        <optgroup label="کرمانشاه">
+                            <option>کنگاور</option>
+                            <option>صحنه</option>
+                            <option>سنقر</option>
+                        </optgroup>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td align="left">
+                    <label>علاقه مندی ها :</label>
+                </td>
+                <td>
+                    <input type="checkbox">سفر
+                    <input type="checkbox">موزیک
+                    <input type="checkbox">ورزش
+                </td>
+            </tr>
+
+            <tr>
+                <td align="left">
+                    <label>فایل :</label>
+                </td>
+                <td>
+                    <input type="file">
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="2" align="center">
+                    <input type="submit" value="ثبت نام">
+                    <input type="reset" value="پاک کردن فرم">
+                </td>
+            </tr>
+        </table>
+
+    </form>
+</fieldset>
+
+</body>
+</html>

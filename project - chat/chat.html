@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHAT</title>
+    <style>
+        .main{
+            width: 340px;
+            height: 650px;
+            border: 1px solid green;
+            margin: 0 auto;
+            border-radius: 15px;
+            background: linear-gradient(rgba(0,0,0,.2), rgb(0,0,0,.2)), url(/preject\ -\ chat/pictures/bbb.webp);
+            background-repeat: no-repeat;
+        }
+        .text-1{
+            width: 150px;
+            height: 25px;
+            position: relative;
+            border-radius: 6px;
+            margin: 20px;
+            padding-left: 20px;
+            background-color: rgb(39, 100, 39);
+            background-size: cover;
+            border: 1px solid green
+        }
+        .alamat-1{
+            width: 10px;
+            height: 10px;
+            position: absolute;
+            background-color: rgb(39, 100, 39);
+            transform: rotateZ(120deg) skew(60deg);
+            left: -5px;
+        }
+
+        .text-2{
+            width: 90px;
+            height: 25px;
+            position: relative;
+            border-radius: 6px;
+            margin-left: 150px;
+            padding-left: 79px;
+            background-color: rgb(73, 128, 73);
+            background-size: cover;
+            border: 1px solid green
+        }
+        .alamat-2{
+            width: 10px;
+            height: 10px;
+            position: absolute;
+            background-color: rgb(73, 128, 73);
+            transform: rotateZ(240deg) skew(115deg);
+            top: 17px;
+            left: 163px;
+        }
+
+        .text-3{
+            width: 150px;
+            height: 25px;
+            position: relative;
+            border-radius: 6px;
+            margin: 20px;
+            padding-left: 20px;
+            background-color: rgb(39, 100, 39);
+            background-size: cover;
+            border: 1px solid green
+        }
+        .alamat-3{
+            width: 10px;
+            height: 10px;
+            position: absolute;
+            background-color: rgb(39, 100, 39);
+            transform: rotateZ(120deg) skew(60deg);
+            left: -5px;
+            top: 18px;
+        }
+
+        .text-4{
+            width: 90px;
+            height: 25px;
+            position: relative;
+            border-radius: 6px;
+            margin-left: 150px;
+            padding-left: 79px;
+            background-color: rgb(73, 128, 73);
+            background-size: cover;
+            border: 1px solid green
+        }
+        .alamat-4{
+            width: 10px;
+            height: 10px;
+            position: absolute;
+            background-color: rgb(73, 128, 73);
+            transform: rotateZ(240deg) skew(115deg);
+            top: 17px;
+            left: 163px;
+        }
+
+        .text-5{
+            width: 170px;
+            height: 45px;
+            position: relative;
+            border-radius: 6px;
+            margin: 20px;
+            padding-left: 10px;
+            padding-right: 10px;
+            background-color: rgb(39, 100, 39);
+            background-size: cover;
+            border: 1px solid green
+        }
+        .alamat-5{
+            width: 10px;
+            height: 10px;
+            position: absolute;
+            background-color: rgb(39, 100, 39);
+            transform: rotateZ(120deg) skew(60deg);
+            left: -5px;
+            top: 37px;
+        }
+
+        .text-6{
+            width: 90px;
+            height: 25px;
+            position: relative;
+            border-radius: 6px;
+            margin-left: 150px;
+            padding-left: 79px;
+            background-color: rgb(73, 128, 73);
+            background-size: cover;
+            border: 1px solid green
+        }
+        .alamat-6{
+            width: 10px;
+            height: 10px;
+            position: absolute;
+            background-color: rgb(73, 128, 73);
+            transform: rotateZ(240deg) skew(115deg);
+            top: 17px;
+            left: 163px;
+        }
+
+        .text-7{
+            width: 150px;
+            height: 25px;
+            position: relative;
+            border-radius: 6px;
+            margin: 20px;
+            padding-left: 20px;
+            background-color: rgb(39, 100, 39);
+            background-size: cover;
+            border: 1px solid green
+        }
+        .alamat-7{
+            width: 10px;
+            height: 10px;
+            position: absolute;
+            background-color: rgb(39, 100, 39);
+            transform: rotateZ(120deg) skew(60deg);
+            left: -5px;
+            top: 18px;
+        }
+
+        .text-8{
+            width: 90px;
+            height: 25px;
+            position: relative;
+            border-radius: 6px;
+            margin-left: 150px;
+            padding-left: 79px;
+            background-color: rgb(73, 128, 73);
+            background-size: cover;
+            border: 1px solid green
+        }
+        .alamat-8{
+            width: 10px;
+            height: 10px;
+            position: absolute;
+            background-color: rgb(73, 128, 73);
+            transform: rotateZ(240deg) skew(115deg);
+            top: 17px;
+            left: 163px;
+        }
+
+        .text-9{
+            width: 150px;
+            height: 25px;
+            position: relative;
+            border-radius: 6px;
+            margin: 20px;
+            padding-left: 20px;
+            background-color: rgb(39, 100, 39);
+            background-size: cover;
+            border: 1px solid green
+        }
+        .alamat-9{
+            width: 10px;
+            height: 10px;
+            position: absolute;
+            background-color: rgb(39, 100, 39);
+            transform: rotateZ(120deg) skew(60deg);
+            left: -5px;
+            top: 18px;
+        }
+
+        .text-10{
+            width: 90px;
+            height: 25px;
+            position: relative;
+            border-radius: 6px;
+            margin-left: 150px;
+            padding-left: 79px;
+            background-color: rgb(73, 128, 73);
+            background-size: cover;
+            border: 1px solid green
+        }
+        .alamat-10{
+            width: 10px;
+            height: 10px;
+            position: absolute;
+            background-color: rgb(73, 128, 73);
+            transform: rotateZ(240deg) skew(115deg);
+            top: 17px;
+            left: 163px;
+        }
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div class="text-1">
+            سلام خوبی؟
+            <div class="alamat-1"></div>
+        </div>
+        <div class="text-2">
+            ممنون مرسی
+            <div class="alamat-2"></div>
+        </div>
+        <div class="text-3">
+            امروز وقت خالی داری؟
+            <div class="alamat-3"></div>
+        </div>
+        <div class="text-4">
+            آره، برای چی؟
+            <div class="alamat-4"></div>
+        </div>
+        <div class="text-5">
+            خوبه پس امروز ساعت 6 غروب بیا استادیوم سانس فوتبال گرفتم
+            <div class="alamat-5"></div>
+        </div>
+        <div class="text-6">
+            عه جدی میگی؟
+            <div class="alamat-6"></div>
+        </div>
+        <div class="text-7">
+            آره آره حتما بیا
+            <div class="alamat-7"></div>
+        </div>
+        <div class="text-8">
+            حله قلب داداش
+            <div class="alamat-8"></div>
+        </div>
+        <div class="text-9">
+            .اوکی پس میبینمت
+            <div class="alamat-9"></div>
+        </div>
+        <div class="text-10">
+            منم همینطور
+            <div class="alamat-10"></div>
+        </div>
+    </div>
+</body>
+</html>

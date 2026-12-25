@@ -1,0 +1,63 @@
+.title{
+    text-align: center;
+}
+
+.titr1{
+    text-align: center;
+    display: inline-block;
+    font-size: large;
+    margin-right: 20px;
+    padding: 20px
+}
+
+.titr2{
+    text-align: center;
+    display: inline-block;
+    font-size: large;
+    
+    padding: 20px
+}
+
+.titr3{
+    text-align: center;
+    display: inline-block;
+    font-size: large;
+    margin-right: 20px;
+    padding: 20px
+}
+
+.titr4{
+    text-align: center;
+    display: inline-block;
+    font-size: large;
+    margin-right: 20px;
+    padding: 20px
+}
+
+.matn1{
+    text-align: right;
+    margin-bottom: 2%;
+}
+
+.matn2{
+    width: 100px;
+    height: 150px;
+    text-align: center;
+}
+
+.matn3{
+    text-align: right;
+    margin-top: 50%;
+}
+
+.pool{
+    direction: ltr;
+    text-align: top;
+    display: inline-block;
+}
+
+.toot{
+    width: 1050px;
+    height: 100px;
+    text-align: right;
+}
